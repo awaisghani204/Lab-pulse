@@ -1,0 +1,2 @@
+# Local environment secrets and machine-specific database credentials
+config/config.local.php

@@ -1,0 +1,9 @@
+# Block all direct HTTP access to files inside config/ (Apache 2.4 with 2.2 fallback).
+# For production, prefer placing config/ outside the web server document root.
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>
