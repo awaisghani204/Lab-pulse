@@ -132,9 +132,3 @@ labpulse/
 - Automated integration and end-to-end test suite (PHPUnit / Playwright).
 
 ---
-
-## Team Members & Credits
-
-- **[Team Member 1]** — Database schema, backend APIs, and staff authentication
-- **[Team Member 2]** — Student grid UI, accessibility, and styling
-- **[Team Member 3]** — Staff dashboard, QA testing, and documentation
